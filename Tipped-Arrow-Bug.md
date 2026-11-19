@@ -6,4 +6,4 @@ I reported this issue back in 2019, and it still has yet to be fixed. This is a 
 
 It's not difficult to patch, either. All you have to do is change the translation strings for these Tipped Arrows, like I did here: https://github.com/Mickey42302/Yukon/tree/main/src/main/resources/assets/minecraft/lang
 
-So please, for everyone's sake: fix this bug. It should have been patched a long time ago.
+So please, for the love of God: fix this bug. It should have been patched a long time ago.
